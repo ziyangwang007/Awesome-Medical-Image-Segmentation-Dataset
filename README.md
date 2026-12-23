@@ -156,6 +156,7 @@ https://www.soumick.com/en/uhura/)
 
 ## MICCAI 2015
 -[BRATS 2015: Brain Tumor Image Segmentation Challenge](https://www.smir.ch/BRATS/Start2015)
+- [BTCV: Multi-Atlas Labeling Beyond the Cranial Vault Workshop and Challenge](https://www.synapse.org/#!Synapse:syn3193805/wiki/217752)
 
 ## ISBI 2015
 - [Longitudinal Multiple Sclerosis Lesion Segmentation Challenge](https://iacl.ece.jhu.edu/index.php?title=MSChallenge)
